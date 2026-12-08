@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/floatingRoot"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+    <!-- Collapsed Minimalist Blue-White Floating Ball -->
+    <FrameLayout
+        android:id="@+id/floatingBall"
+        android:layout_width="46dp"
+        android:layout_height="46dp"
+        android:background="@drawable/bg_floating_ball"
+        android:elevation="6dp">
+
+        <ImageView
+            android:id="@+id/ivBallIcon"
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:layout_gravity="center"
+            android:contentDescription="稍后再看悬浮球"
+            android:src="@drawable/ic_bookmark_blue" />
+    </FrameLayout>
+
+    <!-- Expanded Compact Capsule -->
+    <LinearLayout
+        android:id="@+id/floatingPill"
+        android:layout_width="wrap_content"
+        android:layout_height="46dp"
+        android:background="@drawable/bg_floating_pill"
+        android:elevation="8dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="6dp"
+        android:paddingEnd="6dp"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/btnFloatPaste"
+            android:layout_width="wrap_content"
+            android:layout_height="34dp"
+            android:background="@drawable/bg_btn_blue_pill"
+            android:gravity="center"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:text="粘贴"
+            android:textColor="@color/white"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/btnFloatList"
+            android:layout_width="wrap_content"
+            android:layout_height="34dp"
+            android:layout_marginStart="6dp"
+            android:background="@drawable/bg_btn_tint_pill"
+            android:gravity="center"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:text="列表"
+            android:textColor="@color/blue_primary"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:id="@+id/btnFloatClose"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_marginStart="4dp"
+            android:contentDescription="关闭悬浮窗"
+            android:padding="7dp"
+            android:src="@drawable/ic_close_small" />
+    </LinearLayout>
+</FrameLayout>

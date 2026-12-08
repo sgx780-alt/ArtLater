@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Minimalist Blue & White Palette -->
+    <color name="blue_primary">#2575FC</color>
+    <color name="blue_primary_dark">#1A5FD4</color>
+    <color name="blue_tint_bg">#EAF2FF</color>
+    <color name="blue_tint_border">#C9DFFF</color>
+
+    <color name="surface_page">#F6F9FC</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="border_subtle">#E3ECF7</color>
+
+    <color name="text_primary">#162438</color>
+    <color name="text_secondary">#667A94</color>
+    <color name="text_hint">#94A5BC</color>
+
+    <color name="status_green">#1E9E63</color>
+    <color name="status_green_bg">#E8F7F0</color>
+    <color name="danger_red">#DC4446</color>
+    <color name="danger_red_bg">#FFF0F0</color>
+    <color name="white">#FFFFFF</color>
+</resources>

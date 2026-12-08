@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">稍后再看</string>
+    <string name="accessibility_service_label">稍后再看 · 静默截屏服务</string>
+    <string name="accessibility_service_description">仅在你点击悬浮窗「粘贴」按钮时截取当前画面并存入「稍后再看」相册，不读取页面内容、不联网。</string>
+</resources>
