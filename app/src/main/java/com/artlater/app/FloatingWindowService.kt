@@ -454,7 +454,7 @@ class FloatingWindowService : Service() {
     companion object {
         private const val CHANNEL_ID = "art_later_floating_channel"
         private const val NOTIFICATION_ID = 1001
-        private val NUMERIC_REGEX = Regex("^\d+$")
+        private val NUMERIC_REGEX = Regex("^\\d+$")
         const val ACTION_STOP = "com.artlater.app.ACTION_STOP_FLOATING"
 
         @Volatile
